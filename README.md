@@ -1,0 +1,2 @@
+# LSON
+JSON but smaller
