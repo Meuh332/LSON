@@ -6,7 +6,15 @@ LJSON utilise des caractères pour déclarer le début d'une donnée.
 - 'B' : True
 - 's' : Suite de valeur booléenne jusqu'à 256 éléments
 - 'S' : Suite de valeur booléenne jusqu'à 65'536 éléments
+- 'V' : None
 - 'n' : Suite de valeur None/null jusqu'à 256 éléments
 - 'N' : Suite de valeur None/null jusqu'à 65'536 éléments
-- 'p' : Byte
-- 'P' : Ubyte
+- 'p' : P byte
+- 'P' : N byte
+- 'i' : P int
+- 'I' : N int
+- 'l' : P Long
+- 'L' : N Long
+- 'e' : P Extended
+- 'E' : N extended
+- 'a' : Liste
