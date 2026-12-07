@@ -19,7 +19,7 @@ def serialize(data: list | None | bool | int) -> tuple[bytes, int]:
         return getNone()[0].to_bytes(1, "big"), 1
     elif isinstance(data, int):
         value, size = getnumber(data)
-        return value.to_bytes(size, "big"), value
+        return value.to_bytes(size, "big"), size
     elif isinstance(data, list):
         value, size = getlist(data, serialize)
         return value, size
