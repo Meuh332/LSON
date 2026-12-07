@@ -18,3 +18,5 @@ LJSON utilise des caractères pour déclarer le début d'une donnée.
 - 'e' : P Extended
 - 'E' : N extended
 - 'a' : Liste
+- 'A' : Liste de taille fixe
+- 'f' : Fin de série
