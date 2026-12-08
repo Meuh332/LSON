@@ -20,3 +20,4 @@ LJSON utilise des caractères pour déclarer le début d'une donnée.
 - 'a' : Liste
 - 'A' : Liste de taille fixe
 - 'f' : Fin de série
+- 'd' : floats (doubles)
