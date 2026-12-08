@@ -1,12 +1,10 @@
 from .NoneType import get as getNone
-from .NoneType import get_bulk as getBulkNone
 from .numberType import get as getnumber
 from .listHandler import get as getlist
 from .boolType import get as getBool
-from .boolType import get_bulk as getBulkBool
+from .floatsType import get as getFloat
 
-
-def serialize(data: list | None | bool | int) -> tuple[bytes, int]:
+def serialize(data: list | None | bool | int | float) -> tuple[bytes, int]:
     """
     Sérializer LSON, sérialise une donnée python de format JSON en LSON.
     :param data: La donnée à sérialiser
@@ -23,5 +21,8 @@ def serialize(data: list | None | bool | int) -> tuple[bytes, int]:
     elif isinstance(data, list):
         value, size = getlist(data, serialize)
         return value, size
+    elif isinstance(data, float):
+        value, size = getFloat(data)
+        return value.to_bytes(size, "big"), size
     else:
         raise TypeError(f"Type {type(data)} not supported for serialization")
