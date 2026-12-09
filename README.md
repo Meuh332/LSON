@@ -10,4 +10,4 @@ Ce qui veut dire que le résultat peut toujours être rendu plus compacte avec d
 Il organise les données afin de rendre chaque bit (ou presque) utile,
 
 Example:
-[True, True, False, False, True] -> l|11001|3 (les '|' indiquant les différents octets)
+[True, True, False, False, True] -> l|5|00011001 (les '|' indiquant les différents octets)
