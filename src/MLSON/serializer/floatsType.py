@@ -14,24 +14,21 @@ def get(data: float) -> tuple[int, int]:
     :return: La donnée et le nombre d'octets qu'elle prend.
     """
 
-    num = Decimal(str(data))
-    integer_part = int(num)
-    decimal_part = abs(num - integer_part)
+    data = str(data)
 
-    decimal_part = int(decimal_part * (10 ** (len(str(decimal_part)) - 2)))
+    if "e" in data:
+        raise ValueError("Scientific notation is not supported yet")
+    integer_part, decimal_part = data.split(".")
 
-    final_result = int_type_indicator
+    number = int(integer_part + decimal_part)
 
-    result, size1 = getNumber(integer_part)
+    final_result = (int_type_indicator << 8) | len(decimal_part)
 
-    final_result <<= 8 * size1
+    result, size = getNumber(number)
+
+    final_result <<= 8 * size
     final_result |= result
 
-    decimal_part, size2 = getNumber(decimal_part)
+    return final_result, 2 + size
 
-    final_result <<= 8 * size2
-    final_result |= decimal_part
-
-    return final_result, 1 + size1 + size2
-
-# TODO: optimize the hell out of this
+# TODO: optimize the hell out of this (and implement doubles for precision)
