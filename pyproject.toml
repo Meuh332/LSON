@@ -1,0 +1,11 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "MLSON"
+version = "0.1.0"
+description = "JSON, mais la structure est organisée de manière plus optimale pour atteindre des tailles plus petites sans compression."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
