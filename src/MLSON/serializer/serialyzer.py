@@ -1,3 +1,7 @@
+"""
+Sérialiseur LSON, permettant de sérialiser les données de manière très compactes sans compression.
+"""
+
 from .NoneType import get as getNone
 from .numberType import get as getnumber
 from .listHandler import get as getlist
