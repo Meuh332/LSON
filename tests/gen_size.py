@@ -3,8 +3,6 @@ import MLSON.serializer
 import random
 
 
-path = "testData/world-cities.json"
-
 content = [
     {
         "id": i,
